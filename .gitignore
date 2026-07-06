@@ -1,0 +1,29 @@
+# Android and Gradle build output
+.gradle/
+build/
+app/build/
+*/build/
+
+# Local machine configuration and secrets
+local.properties
+
+# Android Studio / IntelliJ local state
+.idea/
+*.iml
+
+# Generated native/build artifacts
+.cxx/
+externalNativeBuild/
+captures/
+
+# Packaged app artifacts
+*.apk
+*.aab
+*.ap_
+
+# Accidentally extracted dependency/source artifacts
+META-INF/
+com/
+java/
+NOTICE
+deps*.txt
